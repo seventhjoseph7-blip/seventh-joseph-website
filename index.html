@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80">
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80">
-<link rel="stylesheet" href="assets/site.css?v=20261127a">
+<link rel="stylesheet" href="assets/site.css?v=20261204a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,6 +46,7 @@
       <ul class="plain">
         <li><a href="#layanan">Layanan</a></li>
         <li><a href="#cara-kerja">Cara Kerja</a></li>
+        <li><a href="#portofolio">Portofolio</a></li>
         <li><a href="#harga">Harga</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#kontak">Kontak</a></li>
@@ -123,6 +124,56 @@
   </div>
 </section>
 
+<section class="cases" id="portofolio" aria-labelledby="cases-title">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">Portofolio</p><h2 id="cases-title">Studi kasus pekerjaan kami</h2><p>Setiap proyek ditulis dalam urutan masalah, solusi otomasi, dan hasil. Nama klien kami samarkan dan angka kami bulatkan.</p></div>
+    <ol class="case-list plain">
+      <li><article class="case" aria-labelledby="case1-title">
+        <div class="case-head">
+          <div><span class="status live">Sudah berjalan</span><h3 id="case1-title">Input omset harian otomatis ke software akuntansi</h3><p class="case-client">Usaha kuliner multi-outlet · 13 outlet di 2 perusahaan</p></div>
+          <ul class="case-stats plain" aria-label="Ringkasan hasil"><li>13 outlet</li><li>Cocok 100%</li><li>0 selisih</li></ul>
+        </div>
+        <dl class="case-body">
+          <div><dt>Masalah</dt><dd>Omset harian setiap outlet dicatat di Google Sheet dan Excel masing-masing, lalu diketik ulang satu per satu ke Accurate Online. Pekerjaannya lama dan rawan salah ketik.</dd></div>
+          <div><dt>Solusi otomasi</dt><dd>Otomasi membaca data omset dari sheet outlet, mencatatnya sebagai penerimaan dan jurnal di Accurate Online, lalu mencocokkan hasilnya kembali ke sheet sumber. Setiap data dicek dulu sebelum disimpan, dan transaksi yang sudah tercatat tidak bisa masuk dua kali.</dd></div>
+          <div><dt>Hasil</dt><dd>Ratusan transaksi selama satu bulan tercatat otomatis dan cocok 100% dengan data sumber, tanpa selisih.</dd></div>
+        </dl>
+      </article></li>
+      <li><article class="case" aria-labelledby="case2-title">
+        <div class="case-head">
+          <div><span class="status live">Sudah berjalan</span><h3 id="case2-title">Rekonsiliasi dan audit akun</h3><p class="case-client">Usaha kuliner multi-outlet</p></div>
+          <ul class="case-stats plain" aria-label="Ringkasan hasil"><li>± Rp10 juta temuan</li><li>Pinjaman selisih Rp0</li></ul>
+        </div>
+        <dl class="case-body">
+          <div><dt>Masalah</dt><dd>Saldo uang muka sewa lahan, pinjaman karyawan, dan biaya dibayar dimuka belum pernah dicocokkan secara rinci, sehingga kesalahan pencatatan bisa menumpuk tanpa ketahuan.</dd></div>
+          <div><dt>Solusi otomasi</dt><dd>Setiap akun ditelusuri per transaksi dan dicocokkan dengan jadwal sewa, jadwal amortisasi, dan catatan pinjaman. Selisihnya dirinci beserta penyebabnya.</dd></div>
+          <div><dt>Hasil</dt><dd>Ditemukan beban sewa yang tercatat dobel, tanggal amortisasi yang salah, dan outlet yang belum pernah diamortisasi, dengan total temuan sekitar Rp10 juta. Rekonsiliasi pinjaman karyawan selisih Rp0 dan menemukan sisa piutang dari karyawan yang sudah keluar.</dd></div>
+        </dl>
+      </article></li>
+      <li><article class="case" aria-labelledby="case3-title">
+        <div class="case-head">
+          <div><span class="status pilot">Siap uji coba</span><h3 id="case3-title">Sistem absensi sekolah dengan kartu QR</h3><p class="case-client">SMK di pedesaan dengan dana terbatas · belum dipakai di sekolah</p></div>
+          <ul class="case-stats plain" aria-label="Ringkasan hasil"><li>49 tes otomatis lolos</li><li>Bisa tanpa sinyal</li></ul>
+        </div>
+        <dl class="case-body">
+          <div><dt>Masalah</dt><dd>Absensi manual menyita waktu guru dan mudah dititipkan, sementara sekolah tidak punya anggaran untuk mesin absensi atau kartu khusus.</dd></div>
+          <div><dt>Solusi otomasi</dt><dd>Aplikasi Android, dashboard web, dan server sendiri. Siswa cukup membawa kartu QR hasil cetak biasa. Sistem mengecek radius GPS, mendeteksi lokasi palsu, mencatat HP pemindai untuk mencegah titip absen (pola 14 hari), tetap jalan tanpa sinyal dengan antrean yang terkirim otomatis, dan menandatangani setiap data pindaian. Data siswa diimpor dari Dapodik, kartu QR dicetak dari sistem, dan rekap bulanan diekspor ke Excel.</dd></div>
+          <div><dt>Hasil</dt><dd>Produk siap diuji coba di sekolah, dengan 49 pengujian otomatis lolos.</dd></div>
+        </dl>
+      </article></li>
+    </ol>
+
+    <h3 class="more-title">Proyek lain</h3>
+    <ul class="more-grid plain">
+      <li><span class="status demo">Demo</span><h4>Bot Telegram pencatat kuitansi</h4><p>Foto kuitansi atau chat transaksi dibaca AI, dikonfirmasi lewat tombol ✅, lalu tercatat di Google Sheets (n8n). Demo tersedia atas permintaan.</p></li>
+      <li><span class="status internal">Proyek internal</span><h4>Rekonsiliasi rekening efek bulanan</h4><p>Laporan investasi dicocokkan dengan statement bulanan sampai saldonya cocok persis.</p></li>
+      <li><span class="status internal">Proyek internal</span><h4>Dashboard laporan keuangan</h4><p>Laporan otomatis di Google Sheets dengan harga live dan grafik, tersambung langsung ke file sumber.</p></li>
+      <li><span class="status internal">Laporan riset</span><h4>Benchmarking kinerja keuangan</h4><p>Perbandingan kinerja keuangan 8 perusahaan lokal dan internasional dari laporan keuangan publik, setiap angka disertai sumbernya.</p></li>
+    </ul>
+    <p class="cases-note">Punya pekerjaan serupa di kantor Anda? <a href="#kontak">Minta analisis gratis</a> dan kami cek apa yang bisa diotomasi.</p>
+  </div>
+</section>
+
 <section class="pricing" id="harga" aria-labelledby="pricing-title">
   <div class="container"><div class="section-head"><p class="eyebrow">Harga</p><h2 id="pricing-title">Harga yang bisa Anda hitung sendiri</h2><p>Biaya dihitung dari nilai pekerjaan yang diambil alih otomasi, sehingga Anda bisa membandingkannya langsung dengan biaya gaji.</p></div>
   <div class="price-layout">
@@ -191,6 +242,6 @@
 </section>
 </main>
 <footer><div class="container footer-row"><div><div class="footer-brand">Seventh Joseph</div><div>Otomasi administrasi & keuangan dengan AI</div></div><div>© <span id="year">2026</span> Seventh Joseph</div><div><a href="#home">Kembali ke atas <span aria-hidden="true">↑</span></a></div></div></footer>
-<script src="assets/site.js?v=20261127a" defer></script>
+<script src="assets/site.js?v=20261204a" defer></script>
 </body>
 </html>

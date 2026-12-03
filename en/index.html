@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80">
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80">
-<link rel="stylesheet" href="../assets/site.css?v=20261127a">
+<link rel="stylesheet" href="../assets/site.css?v=20261204a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,6 +46,7 @@
       <ul class="plain">
         <li><a href="#services">Services</a></li>
         <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -136,6 +137,56 @@
   </div>
 </section>
 
+<section class="cases" id="portfolio" aria-labelledby="cases-title">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">Portfolio</p><h2 id="cases-title">Case studies from our work</h2><p>Each project is laid out as the problem, the automation, and the result. Client names are withheld and figures are rounded.</p></div>
+    <ol class="case-list plain">
+      <li><article class="case" aria-labelledby="case1-title">
+        <div class="case-head">
+          <div><span class="status live">In use</span><h3 id="case1-title">Daily sales posted automatically to accounting software</h3><p class="case-client">Multi-outlet food business · 13 outlets across 2 companies</p></div>
+          <ul class="case-stats plain" aria-label="Results at a glance"><li>13 outlets</li><li>100% matched</li><li>Zero differences</li></ul>
+        </div>
+        <dl class="case-body">
+          <div><dt>Problem</dt><dd>Each outlet logged its daily sales in its own Google Sheet or Excel file, and staff retyped every entry into Accurate Online. The work was slow and prone to typing errors.</dd></div>
+          <div><dt>Automation</dt><dd>The automation reads sales data from each outlet's sheet, posts it as receipts and journal entries in Accurate Online, then matches the result back to the source sheet. Every entry is checked before it is saved, and a transaction already posted cannot be entered twice.</dd></div>
+          <div><dt>Result</dt><dd>Hundreds of transactions over one month were posted automatically and matched the source data 100%, with no differences.</dd></div>
+        </dl>
+      </article></li>
+      <li><article class="case" aria-labelledby="case2-title">
+        <div class="case-head">
+          <div><span class="status live">In use</span><h3 id="case2-title">Account reconciliation and audit</h3><p class="case-client">Multi-outlet food business</p></div>
+          <ul class="case-stats plain" aria-label="Results at a glance"><li>≈ IDR 10 million found</li><li>Loans: IDR 0 difference</li></ul>
+        </div>
+        <dl class="case-body">
+          <div><dt>Problem</dt><dd>Balances for land-lease advances, employee loans, and prepaid expenses had never been reconciled in detail, so booking errors could build up unnoticed.</dd></div>
+          <div><dt>Automation</dt><dd>Each account was traced transaction by transaction and matched against lease schedules, amortization schedules, and loan records. Every difference was itemized with its cause.</dd></div>
+          <div><dt>Result</dt><dd>We found rent expense booked twice, wrong amortization dates, and outlets that had never been amortized, totaling about IDR 10 million. The employee-loan reconciliation closed with an IDR 0 difference and surfaced balances still owed by former employees.</dd></div>
+        </dl>
+      </article></li>
+      <li><article class="case" aria-labelledby="case3-title">
+        <div class="case-head">
+          <div><span class="status pilot">Ready for pilot</span><h3 id="case3-title">School attendance system with QR cards</h3><p class="case-client">Rural vocational school with a tight budget · not yet in use at a school</p></div>
+          <ul class="case-stats plain" aria-label="Results at a glance"><li>49 automated tests pass</li><li>Works offline</li></ul>
+        </div>
+        <dl class="case-body">
+          <div><dt>Problem</dt><dd>Manual roll call takes up teachers' time and is easy to fake for absent friends, and the school has no budget for attendance machines or special cards.</dd></div>
+          <div><dt>Automation</dt><dd>An Android app, a web dashboard, and a self-hosted server. Students carry a QR card printed on ordinary paper. The system checks GPS radius, detects spoofed locations, records which phone scanned to stop proxy check-ins (14-day pattern), keeps working without signal by queuing scans and sending them later, and signs every scan record. Student data imports from Dapodik, QR cards print from the system, and monthly summaries export to Excel.</dd></div>
+          <div><dt>Result</dt><dd>Ready for a school pilot, with 49 automated tests passing.</dd></div>
+        </dl>
+      </article></li>
+    </ol>
+
+    <h3 class="more-title">Other projects</h3>
+    <ul class="more-grid plain">
+      <li><span class="status demo">Demo</span><h4>Telegram receipt bot</h4><p>AI reads a receipt photo or a chat message about a purchase, the user confirms with a ✅ button, and it is logged in Google Sheets (n8n). Demo available on request.</p></li>
+      <li><span class="status internal">Internal project</span><h4>Monthly brokerage reconciliation</h4><p>Investment reports matched against monthly statements until balances agree exactly.</p></li>
+      <li><span class="status internal">Internal project</span><h4>Financial reporting dashboard</h4><p>An automated Google Sheets report with live prices and charts, linked directly to its source files.</p></li>
+      <li><span class="status internal">Research report</span><h4>Financial performance benchmarking</h4><p>Financial performance of 8 local and international companies compared from public financial statements, with a source for every figure.</p></li>
+    </ul>
+    <p class="cases-note">Have similar work in your office? <a href="#contact">Get a free analysis</a> and we'll check what can be automated.</p>
+  </div>
+</section>
+
 <section class="pricing" id="pricing" aria-labelledby="pricing-title">
   <div class="container"><div class="section-head"><p class="eyebrow">Pricing</p><h2 id="pricing-title">Pricing you can calculate yourself</h2><p>The fee is based on the value of the work the automation takes over, so you can compare it directly with salary costs.</p></div>
   <div class="price-layout">
@@ -204,6 +255,6 @@
 </section>
 </main>
 <footer><div class="container footer-row"><div><div class="footer-brand">Seventh Joseph</div><div>AI admin & finance automation</div></div><div>© <span id="year">2026</span> Seventh Joseph</div><div><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div></div></footer>
-<script src="../assets/site.js?v=20261127a" defer></script>
+<script src="../assets/site.js?v=20261204a" defer></script>
 </body>
 </html>
