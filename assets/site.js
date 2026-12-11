@@ -3,6 +3,26 @@
 const WA_NUMBER = '6282120849850';
 const EMAIL = 'seventhjoseph@gmail.com';
 
+// Visitor statistics (GoatCounter: no cookies, no names). Put the site code from goatcounter.com here;
+// while it is empty nothing is loaded. Only the fact of a click is counted, never what was typed.
+const GOATCOUNTER_CODE = 'seventhjoseph';
+if (GOATCOUNTER_CODE) {
+  const gc = document.createElement('script');
+  gc.async = true;
+  gc.dataset.goatcounter = 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count';
+  gc.src = 'https://gc.zgo.at/count.js';
+  document.head.append(gc);
+}
+function track(name, title) {
+  try { window.goatcounter?.count?.({ path: name, title, event: true }); } catch (e) { /* statistics must never break the page */ }
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href]');
+  if (!a) return;
+  if (a.hostname === 'wa.me') track('klik-whatsapp', 'Klik link WhatsApp');
+  else if (a.protocol === 'mailto:') track('klik-email', 'Klik link email');
+});
+
 // Mobile menu: close the popover after choosing a link.
 const nav = document.getElementById('navlinks');
 nav.addEventListener('click', e => {
@@ -66,6 +86,7 @@ form.addEventListener('submit', e => {
   e.preventDefault();
   const d = form.dataset;
   const via = (e.submitter && e.submitter.value) || 'wa';
+  track(via === 'email' ? 'form-email' : 'form-whatsapp', via === 'email' ? 'Kirim formulir lewat email' : 'Kirim formulir lewat WhatsApp');
   const text = d.greeting + '\n\n'
     + d.lName + ': ' + form.name.value.trim() + '\n'
     + d.lEmail + ': ' + form.email.value.trim() + '\n'
