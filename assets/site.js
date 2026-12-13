@@ -1,7 +1,7 @@
 // Shared behaviour for every language version. Page text lives in the HTML;
 // strings the script builds come from data-* attributes on the elements.
 const WA_NUMBER = '6282120849850';
-const EMAIL = 'seventhjoseph@gmail.com';
+const EMAIL = 'septalogic.official@gmail.com';
 
 // Visitor statistics (GoatCounter: no cookies, no names). Put the site code from goatcounter.com here;
 // while it is empty nothing is loaded. Only the fact of a click is counted, never what was typed.
