@@ -21,6 +21,7 @@ document.addEventListener('click', e => {
   if (!a) return;
   if (a.hostname === 'wa.me') track('klik-whatsapp', 'Klik link WhatsApp');
   else if (a.protocol === 'mailto:') track('klik-email', 'Klik link email');
+  else if (/(^|\.)(instagram|tiktok|facebook)\.com$/.test(a.hostname)) track('klik-' + a.hostname.replace(/^www\./, '').split('.')[0], 'Klik link ' + a.hostname.replace(/^www\./, ''));
 });
 
 // Mobile menu: close the popover after choosing a link.
