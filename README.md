@@ -1,4 +1,4 @@
-# Seventh Joseph — AI Admin & Finance Automation
+# Septa Logic — AI Admin & Finance Automation
 
 Website jasa otomasi AI untuk pekerjaan administrasi dan keuangan yang berulang (UMKM, startup, dan perusahaan asing di Indonesia).
 
