@@ -83,7 +83,7 @@ if (calc) {
 
 // Contact form: open WhatsApp or the visitor's email app with the message filled in.
 const form = document.getElementById('contactForm');
-form.addEventListener('submit', e => {
+if (form) form.addEventListener('submit', e => {
   e.preventDefault();
   const d = form.dataset;
   const via = (e.submitter && e.submitter.value) || 'wa';

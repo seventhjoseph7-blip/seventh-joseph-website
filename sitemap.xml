@@ -16,4 +16,16 @@
     <loc>https://seventhjoseph7-blip.github.io/seventh-joseph-website/links/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
+  <url>
+    <loc>https://seventhjoseph7-blip.github.io/seventh-joseph-website/demo/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/demo/"/>
+  </url>
+  <url>
+    <loc>https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/demo/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/demo/"/>
+  </url>
 </urlset>

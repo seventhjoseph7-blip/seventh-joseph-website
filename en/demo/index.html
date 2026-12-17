@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Admin & Finance Bot Demos | Septa Logic</title>
+<meta name="description" content="See 3 Septa Logic demo bots at work: receipt photos logged in Google Sheets, chat messages posted as journals in Accurate Online, and a cash book run from chat.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/demo/">
+<link rel="alternate" hreflang="id" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/demo/">
+<link rel="alternate" hreflang="en" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/demo/">
+<link rel="alternate" hreflang="x-default" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/demo/">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t})();</script>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/demo/">
+<meta property="og:title" content="AI admin & finance bot demos | Septa Logic">
+<meta property="og:description" content="Receipts to Google Sheets, chat to Accurate journals, and a cash book in chat. See the flows.">
+<meta property="og:image" content="https://seventhjoseph7-blip.github.io/seventh-joseph-website/assets/septa-logic-profil-640.jpg">
+<link rel="icon" href="../../assets/septa-logic-profil-640.jpg">
+<link rel="stylesheet" href="../../assets/site.css?v=20261204a">
+<link rel="stylesheet" href="../../assets/demo.css?v=20261218a">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="../" aria-label="Septa Logic, home"><span class="logo" aria-hidden="true">7</span><span>Septa Logic<small>AI ADMIN & FINANCE AUTOMATION</small></span></a>
+    <nav class="navlinks" id="navlinks" popover="auto" aria-label="Main">
+      <ul class="plain">
+        <li><a href="../#services">Services</a></li>
+        <li><a href="../#how-it-works">How It Works</a></li>
+        <li><a href="./" aria-current="page">Demo</a></li>
+        <li><a href="../#pricing">Pricing</a></li>
+        <li><a href="../#faq">FAQ</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" aria-label="Language"><a href="../../demo/" hreflang="id" lang="id">ID</a><a href="./" hreflang="en" lang="en" aria-current="true">EN</a></div>
+      <a class="btn nav-cta" href="../#contact">Free Analysis</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light/dark mode" title="Switch light/dark mode"><span class="to-dark" aria-hidden="true">☾</span><span class="to-light" aria-hidden="true">☀</span></button>
+      <button class="menu" type="button" popovertarget="navlinks" aria-label="Menu"><span class="i-open" aria-hidden="true">☰</span><span class="i-close" aria-hidden="true">×</span></button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="demo-hero">
+  <div class="container">
+    <p class="eyebrow">Demo</p>
+    <h1>See the automation at work</h1>
+    <p>Three Telegram bots we built with n8n and AI. Staff send a photo or a single line of chat, check what the AI read, and tap ✅. The data lands in Google Sheets or in the accounting software.</p>
+    <p class="demo-note">The conversations below replay the flows of our demo bots, using sample data and a sample company (PT ABC). No client data. The demo bots reply in Indonesian; a bot built for your company can work in English. Want to try one yourself? <a href="../#contact">Ask for demo access</a>.</p>
+    <nav class="demo-jump" aria-label="Choose a demo">
+      <a href="#kuitansi">🧾 Receipts → Google Sheets</a>
+      <a href="#accurate">📒 Chat → Accurate journal</a>
+      <a href="#anggaran">💰 Cash book in chat</a>
+    </nav>
+  </div>
+</section>
+
+<section class="demo" id="kuitansi" aria-labelledby="d1-title">
+  <div class="container demo-grid">
+    <div class="demo-text">
+      <p class="eyebrow">Demo 1</p>
+      <h2 id="d1-title">Receipt photos go straight into Google Sheets</h2>
+      <p>For businesses that still collect paper receipts and retype them at the end of the day.</p>
+      <ol>
+        <li>Staff take a photo of the receipt and send it to the bot.</li>
+        <li>The AI reads the date, shop, items, subtotal, VAT and total, and picks a category.</li>
+        <li>Staff check what it read. If something is wrong, they tap ❌ and nothing is recorded.</li>
+        <li>After ✅, a new row is added to Google Sheets right away.</li>
+      </ol>
+      <p>No photo needed either: just type the transaction, for example "beli bensin 50rb di Pertamina" (fuel, Rp 50k).</p>
+      <ul class="demo-tags"><li>Telegram</li><li>n8n</li><li>AI vision</li><li>Google Sheets</li></ul>
+    </div>
+    <div>
+      <div class="phone">
+        <div class="phone-top"><span class="av" aria-hidden="true">K</span><div><b>Bot Kuitansi (demo)</b><small>bot</small></div></div>
+        <div class="chat" aria-label="Sample conversation with the receipt bot">
+          <div class="receipt step me" data-wait="600"><b>TB SUMBER MAKMUR</b>05/12/2026  10:42
+------------------------
+Semen 50kg   2 x 65.000
+            130.000
+Paku 5cm     1 kg  28.000
+------------------------
+TOTAL        Rp158.000
+TUNAI        Rp160.000</div>
+          <div class="msg bot step" data-wait="1800">🧾 Kuitansi terbaca (K-0514)
+
+📅 Tanggal: 2026-12-05
+🏪 Toko: TB Sumber Makmur
+📦 Item: Semen 50kg ×2, Paku 5cm 1kg
+💰 Subtotal: Rp 158.000
+🧮 PPN: Rp 0
+✅ Total: Rp 158.000
+🏷️ Kategori: Bahan Baku
+
+Apakah data ini benar?</div>
+          <div class="btns step" data-wait="500"><span id="k-ok">✅ Benar</span><span>❌ Batal</span></div>
+          <div class="note step" data-wait="1600" data-press="#k-ok">✅ Benar ditekan · Tersimpan ✅</div>
+          <div class="sheet step" data-wait="1200"><div class="cap">Google Sheets · Demo Kuitansi</div><table>
+            <tr><th>Tanggal</th><th>Toko</th><th>Kategori</th><th>Total</th></tr>
+            <tr><td>2026-12-04</td><td>Indomaret</td><td>ATK</td><td>45.500</td></tr>
+            <tr><td>2026-12-04</td><td>Pertamina</td><td>Transportasi</td><td>50.000</td></tr>
+            <tr class="new"><td>2026-12-05</td><td>TB Sumber Makmur</td><td>Bahan Baku</td><td>158.000</td></tr>
+          </table></div>
+          <div class="msg me step" data-wait="1700">beli bensin 50rb di Pertamina</div>
+          <div class="msg bot step" data-wait="1800">💬 Transaksi dari chat (K-0515)
+
+📅 Tanggal: 2026-12-05
+🏪 Toko: Pertamina
+📦 Item: Bensin
+✅ Total: Rp 50.000
+🏷️ Kategori: Transportasi
+
+Apakah data ini benar?</div>
+          <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="replay"><button type="button">↻ Replay</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="accurate" aria-labelledby="d2-title">
+  <div class="container demo-grid">
+    <div class="demo-text">
+      <p class="eyebrow">Demo 2</p>
+      <h2 id="d2-title">One line of chat becomes a journal in Accurate Online</h2>
+      <p>For companies already on Accurate Online that want staff or owners to record transactions from their phone without opening the accounting software.</p>
+      <ol>
+        <li>Send the transaction in everyday words, or a photo of the invoice.</li>
+        <li>Before saving, the bot shows the debit/credit journal it will create, with the real account numbers from Accurate.</li>
+        <li>After ✅, the transaction is saved in Accurate and the bot shows the journal that was actually posted.</li>
+        <li>Works in team groups, and every transaction records who entered it. Quick reports come from commands such as /saldo, /labarugi, /hutang and /piutang.</li>
+      </ol>
+      <p>The bot also handles purchases, sales, inventory, VAT, foreign currency at Bank Indonesia's daily middle rate, corrections and cancellations.</p>
+      <ul class="demo-tags"><li>Telegram</li><li>n8n</li><li>AI</li><li>Accurate Online API</li><li>BI exchange rate</li></ul>
+    </div>
+    <div>
+      <div class="phone">
+        <div class="phone-top"><span class="av" aria-hidden="true">A</span><div><b>Bot Accurate PT ABC (demo)</b><small>bot</small></div></div>
+        <div class="chat" aria-label="Sample conversation with the Accurate bot">
+          <div class="msg me step" data-wait="600">bayar air PDAM 230rb dari bank</div>
+          <div class="msg bot step" data-wait="2000">💸 Pengeluaran (Pembayaran Lain, lunas)
+📅 06/12/2026
+🏦 Dari: Bank (110102)
+📂 Akun: Beban PAM (600012)
+👤 Dibayar ke: PDAM
+💵 Rp 230.000
+
+📒 Jurnal yang akan dibuat:<span class="j">D  600012 Beban PAM   230.000
+   K  110102 Bank      230.000</span>
+Kirim ke Accurate PT ABC?</div>
+          <div class="btns step" data-wait="500"><span id="a-ok">✅ Kirim</span><span>❌ Batal</span></div>
+          <div class="note step" data-wait="1500" data-press="#a-ok">✅ Kirim ditekan</div>
+          <div class="msg bot step" data-wait="1800">✅ Tersimpan di Accurate:
+Pembayaran 110102.2026.12.00011
+
+📒 Jurnal tercatat di Accurate:<span class="j">D  600012 Beban PAM   230.000
+   K  110102 Bank      230.000</span>👍 Dikonfirmasi oleh Owner</div>
+          <div class="msg me step" data-wait="1600">/saldo</div>
+          <div class="msg bot step" data-wait="1600">🏦 Saldo Kas & Bank PT ABC
+
+• Kas Kecil (110101): Rp 4.875.000
+• Bank (110102): Rp 182.340.000
+• Bank CNY (110103): Rp 27.150.000
+
+Total: Rp 214.365.000</div>
+          <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="replay"><button type="button">↻ Replay</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="anggaran" aria-labelledby="d3-title">
+  <div class="container demo-grid">
+    <div class="demo-text">
+      <p class="eyebrow">Demo 3</p>
+      <h2 id="d3-title">A cash book in chat, with the balance always in view</h2>
+      <p>For small business owners, or personal finances, where every income, expense and saving should be recorded neatly without opening a spreadsheet.</p>
+      <ol>
+        <li>Type the transaction as you normally would, or send a photo of the receipt.</li>
+        <li>The AI works out the type (income, expense or saving) and the category.</li>
+        <li>After ✅, the transaction is recorded in Google Sheets and the bot replies with the new balance.</li>
+        <li>Type /saldo any time to see the balance and the latest transaction.</li>
+      </ol>
+      <ul class="demo-tags"><li>Telegram</li><li>n8n</li><li>AI</li><li>Google Sheets</li></ul>
+    </div>
+    <div>
+      <div class="phone">
+        <div class="phone-top"><span class="av" aria-hidden="true">B</span><div><b>Bot Buku Kas (demo)</b><small>bot</small></div></div>
+        <div class="chat" aria-label="Sample conversation with the cash book bot">
+          <div class="msg me step" data-wait="600">makan siang tim 45rb</div>
+          <div class="msg bot step" data-wait="1700">💸 Expenses (B-2201)
+
+📅 2026-12-18
+🏷️ Food &amp; Groceries
+📝 Makan siang tim
+💵 Rp 45.000
+
+Simpan ke Budget Tracking?</div>
+          <div class="btns step" data-wait="500"><span id="b-ok1">✅ Simpan</span><span>❌ Batal</span></div>
+          <div class="note step" data-wait="1400" data-press="#b-ok1">✅ Simpan ditekan</div>
+          <div class="msg bot step" data-wait="1200">✅ Tersimpan di baris 87
+💼 Saldo sekarang: Rp 12.455.000</div>
+          <div class="msg me step" data-wait="1700">terima pembayaran jasa desain 2,5jt</div>
+          <div class="msg bot step" data-wait="1700">💰 Income (B-2202)
+
+📅 2026-12-18
+🏷️ Business Income
+📝 Pembayaran jasa desain
+💵 Rp 2.500.000
+
+Simpan ke Budget Tracking?</div>
+          <div class="btns step" data-wait="500"><span id="b-ok2">✅ Simpan</span><span>❌ Batal</span></div>
+          <div class="note step" data-wait="1400" data-press="#b-ok2">✅ Simpan ditekan</div>
+          <div class="msg bot step" data-wait="1200">✅ Tersimpan di baris 88
+💼 Saldo sekarang: Rp 14.955.000</div>
+          <div class="msg me step" data-wait="1600">/saldo</div>
+          <div class="msg bot step" data-wait="1500">💼 Saldo sekarang: Rp 14.955.000
+🕒 Transaksi terakhir: 2026-12-18 · Income · Business Income · Pembayaran jasa desain · Rp 2.500.000</div>
+          <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="replay"><button type="button">↻ Replay</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="demo-cta">
+  <div class="container">
+    <h2>Which admin work would you like to automate?</h2>
+    <p>Tell us how your team works today. We map what can be automated, and the analysis is free.</p>
+    <a class="btn" href="../#contact">Get a Free Analysis →</a>
+  </div>
+</section>
+
+</main>
+<footer><div class="container footer-row"><div><div class="footer-brand">Septa Logic</div><div>AI admin & finance automation</div></div><div>© <span id="year">2026</span> Septa Logic</div><div class="footer-social"><a href="https://www.instagram.com/septalogic.ai/" target="_blank" rel="noopener" aria-label="Instagram @septalogic.ai">Instagram</a> · <a href="https://www.tiktok.com/@septalogic" target="_blank" rel="noopener" aria-label="TikTok @septalogic">TikTok</a> · <a href="https://www.facebook.com/profile.php?id=61597426114682" target="_blank" rel="noopener" aria-label="Facebook Septa Logic">Facebook</a></div><div><a href="../">Home <span aria-hidden="true">↑</span></a></div></div></footer>
+<script src="../../assets/site.js?v=20261218a" defer></script>
+<script src="../../assets/demo.js?v=20261218a" defer></script>
+</body>
+</html>
