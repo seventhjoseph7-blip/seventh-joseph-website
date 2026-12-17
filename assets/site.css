@@ -218,6 +218,9 @@
 }
 
 @layer responsive {
+  @media (max-width:1240px){
+    :root:lang(ru) .nav-cta{display:none}
+  }
   @media (max-width:1020px){
     .navlinks ul{gap:14px}
     .nav-cta{display:none}
@@ -232,7 +235,7 @@
     .case-body{grid-template-columns:1fr}
     .more-grid{grid-template-columns:repeat(2,1fr)}
   }
-  @media (max-width:760px){
+  @media (max-width:880px){
     .nav{min-block-size:68px}
     .menu{display:inline-grid;place-items:center}
     .navlinks:not(:popover-open){display:none}

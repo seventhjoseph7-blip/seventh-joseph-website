@@ -5,12 +5,14 @@
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="id" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/ru/"/>
   </url>
   <url>
     <loc>https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/</loc>
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="id" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/ru/"/>
   </url>
   <url>
     <loc>https://seventhjoseph7-blip.github.io/seventh-joseph-website/links/</loc>
@@ -27,5 +29,12 @@
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="id" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/demo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/demo/"/>
+  </url>
+  <url>
+    <loc>https://seventhjoseph7-blip.github.io/seventh-joseph-website/ru/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://seventhjoseph7-blip.github.io/seventh-joseph-website/ru/"/>
   </url>
 </urlset>

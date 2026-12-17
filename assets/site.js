@@ -49,7 +49,7 @@ if (themeBtn) {
 // Savings calculator.
 const calc = document.getElementById('calc');
 if (calc) {
-  const locale = document.documentElement.lang === 'id' ? 'id-ID' : 'en-US';
+  const locale = { id: 'id-ID', ru: 'ru-RU' }[document.documentElement.lang] || 'en-US';
   const fmt = new Intl.NumberFormat(locale, { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 });
   const group = new Intl.NumberFormat(locale);
   const digits = s => s.replace(/\D/g, '');
